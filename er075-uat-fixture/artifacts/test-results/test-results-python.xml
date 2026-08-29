@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="0.399" timestamp="2026-08-21T20:47:05.593066+05:30" hostname="YAHYA-PC"><testcase classname="tests.test_calculator" name="test_add_passes" time="0.006" /></testsuite></testsuites>
